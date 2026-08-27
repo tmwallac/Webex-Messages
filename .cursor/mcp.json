@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "webex-messaging": {
+      "url": "https://mcp.webexapis.com/mcp/webex-messaging",
+      "auth": {
+        "CLIENT_ID": "${env:WEBEX_MCP_CLIENT_ID}",
+        "CLIENT_SECRET": "${env:WEBEX_MCP_CLIENT_SECRET}",
+        "scopes": [
+          "spark:mcp",
+          "spark:messages_read",
+          "spark:messages_write",
+          "spark:rooms_read"
+        ]
+      }
+    }
+  }
+}
